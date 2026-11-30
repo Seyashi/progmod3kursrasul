@@ -1,0 +1,10 @@
+D:\guseynovrasul\lb333\lb333\bin\Debug\lb333.exe.config
+D:\guseynovrasul\lb333\lb333\bin\Debug\lb333.exe
+D:\guseynovrasul\lb333\lb333\bin\Debug\lb333.pdb
+D:\guseynovrasul\lb333\lb333\obj\Debug\lb333.csproj.AssemblyReference.cache
+D:\guseynovrasul\lb333\lb333\obj\Debug\lb333.Form1.resources
+D:\guseynovrasul\lb333\lb333\obj\Debug\lb333.Properties.Resources.resources
+D:\guseynovrasul\lb333\lb333\obj\Debug\lb333.csproj.GenerateResource.cache
+D:\guseynovrasul\lb333\lb333\obj\Debug\lb333.csproj.CoreCompileInputs.cache
+D:\guseynovrasul\lb333\lb333\obj\Debug\lb333.exe
+D:\guseynovrasul\lb333\lb333\obj\Debug\lb333.pdb
