@@ -85,7 +85,7 @@ namespace MusicLibrary
             Console.WriteLine(work);
             Console.WriteLine(song);
             Console.WriteLine(instrumental);
-            Console.ReadKey();
+Console.WriteLine(collection);
         }
     }
 }
