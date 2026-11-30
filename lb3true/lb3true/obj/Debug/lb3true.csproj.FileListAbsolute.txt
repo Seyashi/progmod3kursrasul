@@ -1,0 +1,10 @@
+D:\guseynovrasul\lb3true\lb3true\bin\Debug\lb3true.exe.config
+D:\guseynovrasul\lb3true\lb3true\bin\Debug\lb3true.exe
+D:\guseynovrasul\lb3true\lb3true\bin\Debug\lb3true.pdb
+D:\guseynovrasul\lb3true\lb3true\obj\Debug\lb3true.csproj.AssemblyReference.cache
+D:\guseynovrasul\lb3true\lb3true\obj\Debug\lb3true.Form1.resources
+D:\guseynovrasul\lb3true\lb3true\obj\Debug\lb3true.Properties.Resources.resources
+D:\guseynovrasul\lb3true\lb3true\obj\Debug\lb3true.csproj.GenerateResource.cache
+D:\guseynovrasul\lb3true\lb3true\obj\Debug\lb3true.csproj.CoreCompileInputs.cache
+D:\guseynovrasul\lb3true\lb3true\obj\Debug\lb3true.exe
+D:\guseynovrasul\lb3true\lb3true\obj\Debug\lb3true.pdb
