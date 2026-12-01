@@ -1,0 +1,10 @@
+D:\guseynovrasul\Asociaciya\Asociaciya\bin\Debug\Asociaciya.exe.config
+D:\guseynovrasul\Asociaciya\Asociaciya\bin\Debug\Asociaciya.exe
+D:\guseynovrasul\Asociaciya\Asociaciya\bin\Debug\Asociaciya.pdb
+D:\guseynovrasul\Asociaciya\Asociaciya\obj\Debug\Asociaciya.csproj.AssemblyReference.cache
+D:\guseynovrasul\Asociaciya\Asociaciya\obj\Debug\Asociaciya.Form1.resources
+D:\guseynovrasul\Asociaciya\Asociaciya\obj\Debug\Asociaciya.Properties.Resources.resources
+D:\guseynovrasul\Asociaciya\Asociaciya\obj\Debug\Asociaciya.csproj.GenerateResource.cache
+D:\guseynovrasul\Asociaciya\Asociaciya\obj\Debug\Asociaciya.csproj.CoreCompileInputs.cache
+D:\guseynovrasul\Asociaciya\Asociaciya\obj\Debug\Asociaciya.exe
+D:\guseynovrasul\Asociaciya\Asociaciya\obj\Debug\Asociaciya.pdb
