@@ -1,0 +1,10 @@
+D:\guseynovrasul\zavisimost'\zavisimost'\bin\Debug\zavisimost'.exe.config
+D:\guseynovrasul\zavisimost'\zavisimost'\bin\Debug\zavisimost'.exe
+D:\guseynovrasul\zavisimost'\zavisimost'\bin\Debug\zavisimost'.pdb
+D:\guseynovrasul\zavisimost'\zavisimost'\obj\Debug\zavisimost'.csproj.AssemblyReference.cache
+D:\guseynovrasul\zavisimost'\zavisimost'\obj\Debug\zavisimost_.Form1.resources
+D:\guseynovrasul\zavisimost'\zavisimost'\obj\Debug\zavisimost_.Properties.Resources.resources
+D:\guseynovrasul\zavisimost'\zavisimost'\obj\Debug\zavisimost'.csproj.GenerateResource.cache
+D:\guseynovrasul\zavisimost'\zavisimost'\obj\Debug\zavisimost'.csproj.CoreCompileInputs.cache
+D:\guseynovrasul\zavisimost'\zavisimost'\obj\Debug\zavisimost'.exe
+D:\guseynovrasul\zavisimost'\zavisimost'\obj\Debug\zavisimost'.pdb
