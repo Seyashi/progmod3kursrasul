@@ -1,0 +1,10 @@
+D:\guseynovrasul\nasledovaniye\nasledovaniye\bin\Debug\nasledovaniye.exe.config
+D:\guseynovrasul\nasledovaniye\nasledovaniye\bin\Debug\nasledovaniye.exe
+D:\guseynovrasul\nasledovaniye\nasledovaniye\bin\Debug\nasledovaniye.pdb
+D:\guseynovrasul\nasledovaniye\nasledovaniye\obj\Debug\nasledovaniye.csproj.AssemblyReference.cache
+D:\guseynovrasul\nasledovaniye\nasledovaniye\obj\Debug\nasledovaniye.Form1.resources
+D:\guseynovrasul\nasledovaniye\nasledovaniye\obj\Debug\nasledovaniye.Properties.Resources.resources
+D:\guseynovrasul\nasledovaniye\nasledovaniye\obj\Debug\nasledovaniye.csproj.GenerateResource.cache
+D:\guseynovrasul\nasledovaniye\nasledovaniye\obj\Debug\nasledovaniye.csproj.CoreCompileInputs.cache
+D:\guseynovrasul\nasledovaniye\nasledovaniye\obj\Debug\nasledovaniye.exe
+D:\guseynovrasul\nasledovaniye\nasledovaniye\obj\Debug\nasledovaniye.pdb
