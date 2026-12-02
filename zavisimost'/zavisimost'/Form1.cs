@@ -19,9 +19,9 @@ namespace zavisimost_
 
         private void buttonDrive_Click(object sender, EventArgs e)
         {
-            Car car  = new Car { Model = "Toyota" };
-            Driver driver = new Driver();
-            driver.Drive(car);
+            Film film  = new Film { Model = " horror" };
+            Jenre jenre = new Jenre();
+            jenre.Jenres(film);
         }
     }
 }

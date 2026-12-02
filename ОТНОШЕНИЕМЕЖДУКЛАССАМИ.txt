@@ -1,0 +1,122 @@
+ОТНОШЕНИЕ МЕЖДУ КЛАССАМИ
+
+
+
+---НАСЛЕДОВАНИЕ---
+
+-FILM.cs-
+{
+    public class Film
+    {
+        public virtual string Watch() => "Film is watching";
+    }
+}
+
+-JENRE.cs-
+{
+        public class Jenre : Film
+        {
+            public override string Watch() => "Watching jenre: ";
+        }
+}
+
+
+
+---АССОЦИАЦИЯ---
+
+-FILM.cs-
+{
+    public class Film
+    {
+        public string Name { get; set; }
+    }
+}
+
+-JENRE.cs-
+{
+    public class Jenre
+    {
+        private Film outFilm;
+
+        public void OutFilm(Film film)
+        {
+            outFilm = film;
+        }
+        public Film GetFilm()
+        {
+            return outFilm;
+        }
+    }
+}
+
+
+
+---АГРЕГАЦИЯ---
+
+-FILM.cs-
+{
+    public class Film
+    {
+        public string Name { get; set; }
+    }
+
+-JENRE.cs-
+{
+    public class Jenre
+    {
+        public Film Film { get; set; }
+    }
+}
+
+---КОМПОЗИЦИЯ---
+
+-FILM.cs-
+{
+    public class Film
+    {
+        private Jenre horror;
+        private Jenre comedy;
+
+        public Film()
+   {
+        horror = new Jenre { Name = "Horror" };
+        comedy = new Jenre { Name = "Comedy" };
+   }
+    public string GetJenresInfo()
+        {
+            return horror.Name + "," + comedy.Name;
+        }
+
+-JENRE.cs-
+{
+    public class Jenre
+    {
+        public string Name { get; set; }
+    }
+}
+
+---ЗАВИСИМОСТЬ---
+
+-FILM.cs-
+
+{
+    public class Film
+    {
+        public string Model { get; set; }
+    }
+}
+
+-JENRE.cs-
+{
+    public class Jenre
+    {
+        public void Jenres(Film film)
+        {
+            MessageBox.Show("Jenre a  " + film.Model);
+        }
+    }
+}
+
+
+
+

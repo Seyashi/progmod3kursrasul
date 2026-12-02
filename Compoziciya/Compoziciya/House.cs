@@ -6,19 +6,19 @@ using System.Threading.Tasks;
 
 namespace Compoziciya
 {
-    public class House
+    public class Film
     {
-        private Room livingRoom;
-        private Room bedroom;
+        private Jenre horror;
+        private Jenre comedy;
 
-        public House()
-   {
-        livingRoom = new Room { Name = "living  Room" };
-        bedroom = new Room { Name = "Bedroom" };
-   }
-    public string GetRoomsInfo()
+        public Film()
         {
-            return livingRoom.Name + "," + bedroom.Name;
+            horror = new Jenre { Name = "Horror" };
+            comedy = new Jenre { Name = "Comedy" };
+        }
+        public string GetJenresInfo()
+        {
+            return horror.Name + "," + comedy.Name;
         }
     }
 }

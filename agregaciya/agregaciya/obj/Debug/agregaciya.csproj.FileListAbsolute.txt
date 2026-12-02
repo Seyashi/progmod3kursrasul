@@ -8,3 +8,4 @@ D:\guseynovrasul\agregaciya\agregaciya\obj\Debug\agregaciya.csproj.GenerateResou
 D:\guseynovrasul\agregaciya\agregaciya\obj\Debug\agregaciya.csproj.CoreCompileInputs.cache
 D:\guseynovrasul\agregaciya\agregaciya\obj\Debug\agregaciya.exe
 D:\guseynovrasul\agregaciya\agregaciya\obj\Debug\agregaciya.pdb
+D:\guseynovrasul\agregaciya\agregaciya\obj\Debug\agregaciya.exe.config

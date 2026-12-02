@@ -8,11 +8,11 @@ using System.Windows.Forms;
 
 namespace zavisimost_
 {
-    public  class Driver
+    public class Jenre
     {
-        public void Drive(Car car)
+        public void Jenres(Film film)
         {
-            MessageBox.Show("Driving a " + car.Model);
+            MessageBox.Show("Jenre a  " + film.Model);
         }
     }
 }

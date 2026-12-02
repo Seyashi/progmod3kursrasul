@@ -8,3 +8,4 @@ D:\guseynovrasul\Compoziciya\Compoziciya\obj\Debug\Compoziciya.csproj.GenerateRe
 D:\guseynovrasul\Compoziciya\Compoziciya\obj\Debug\Compoziciya.csproj.CoreCompileInputs.cache
 D:\guseynovrasul\Compoziciya\Compoziciya\obj\Debug\Compoziciya.exe
 D:\guseynovrasul\Compoziciya\Compoziciya\obj\Debug\Compoziciya.pdb
+D:\guseynovrasul\Compoziciya\Compoziciya\obj\Debug\Compoziciya.exe.config

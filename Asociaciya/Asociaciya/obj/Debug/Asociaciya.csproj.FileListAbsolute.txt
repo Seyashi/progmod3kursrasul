@@ -8,3 +8,4 @@ D:\guseynovrasul\Asociaciya\Asociaciya\obj\Debug\Asociaciya.csproj.GenerateResou
 D:\guseynovrasul\Asociaciya\Asociaciya\obj\Debug\Asociaciya.csproj.CoreCompileInputs.cache
 D:\guseynovrasul\Asociaciya\Asociaciya\obj\Debug\Asociaciya.exe
 D:\guseynovrasul\Asociaciya\Asociaciya\obj\Debug\Asociaciya.pdb
+D:\guseynovrasul\Asociaciya\Asociaciya\obj\Debug\Asociaciya.exe.config

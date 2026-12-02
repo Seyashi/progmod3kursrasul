@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace zavisimost_
 {
-    public class Car
+    public class Film
     {
         public string Model { get; set; }
     }

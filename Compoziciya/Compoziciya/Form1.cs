@@ -19,8 +19,8 @@ namespace Compoziciya
 
         private void buttonShowRooms_Click(object sender, EventArgs e)
         {
-            House house = new House();
-            MessageBox.Show("Rooms: " + house.GetRoomsInfo());
+            Film film = new Film();
+            MessageBox.Show("Jenres: " + film.GetJenresInfo());
         }
     }
 }

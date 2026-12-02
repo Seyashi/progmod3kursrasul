@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Compoziciya
 {
-    public class Room
+    public class Jenre
     {
         public string Name { get; set; }
     }

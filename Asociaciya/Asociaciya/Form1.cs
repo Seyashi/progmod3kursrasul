@@ -19,12 +19,12 @@ namespace Asociaciya
 
         private void buttonEnroll_Click(object sender, EventArgs e)
         {
-            Course course = new Course();
+            Jenre jenre = new Jenre();
 
-            Student student = new Student { Name = "Alice" };
-            course.EnrollStudent(student);
+           Film film = new Film { Name = "Horror" };
+            jenre.OutFilm(film);
 
-            MessageBox.Show("Enrolled: " + course.GetStudent().Name);
+            MessageBox.Show("Outed: " + jenre.GetFilm().Name);
             
             
         }

@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "D:\\guseynovrasul\\nasledovaniye\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{749D304D-C0FE-42CB-A73C-F09EFC89E5FA}|nasledovaniye\\nasledovaniye.csproj|D:\\guseynovrasul\\nasledovaniye\\nasledovaniye\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{749D304D-C0FE-42CB-A73C-F09EFC89E5FA}|nasledovaniye\\nasledovaniye.csproj|solutionrelative:nasledovaniye\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{749D304D-C0FE-42CB-A73C-F09EFC89E5FA}|nasledovaniye\\nasledovaniye.csproj|D:\\guseynovrasul\\nasledovaniye\\nasledovaniye\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{749D304D-C0FE-42CB-A73C-F09EFC89E5FA}|nasledovaniye\\nasledovaniye.csproj|solutionrelative:nasledovaniye\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{749D304D-C0FE-42CB-A73C-F09EFC89E5FA}|nasledovaniye\\nasledovaniye.csproj|d:\\guseynovrasul\\nasledovaniye\\nasledovaniye\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{749D304D-C0FE-42CB-A73C-F09EFC89E5FA}|nasledovaniye\\nasledovaniye.csproj|solutionrelative:nasledovaniye\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{749D304D-C0FE-42CB-A73C-F09EFC89E5FA}|nasledovaniye\\nasledovaniye.csproj|d:\\guseynovrasul\\nasledovaniye\\nasledovaniye\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{749D304D-C0FE-42CB-A73C-F09EFC89E5FA}|nasledovaniye\\nasledovaniye.csproj|D:\\guseynovrasul\\nasledovaniye\\nasledovaniye\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{749D304D-C0FE-42CB-A73C-F09EFC89E5FA}|nasledovaniye\\nasledovaniye.csproj|solutionrelative:nasledovaniye\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{749D304D-C0FE-42CB-A73C-F09EFC89E5FA}|nasledovaniye\\nasledovaniye.csproj|d:\\guseynovrasul\\nasledovaniye\\nasledovaniye\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{749D304D-C0FE-42CB-A73C-F09EFC89E5FA}|nasledovaniye\\nasledovaniye.csproj|solutionrelative:nasledovaniye\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{749D304D-C0FE-42CB-A73C-F09EFC89E5FA}|nasledovaniye\\nasledovaniye.csproj|d:\\guseynovrasul\\nasledovaniye\\nasledovaniye\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{749D304D-C0FE-42CB-A73C-F09EFC89E5FA}|nasledovaniye\\nasledovaniye.csproj|solutionrelative:nasledovaniye\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -42,54 +42,53 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Form1.cs",
               "DocumentMoniker": "D:\\guseynovrasul\\nasledovaniye\\nasledovaniye\\Form1.cs",
               "RelativeDocumentMoniker": "nasledovaniye\\Form1.cs",
-              "ToolTip": "D:\\guseynovrasul\\nasledovaniye\\nasledovaniye\\Form1.cs",
-              "RelativeToolTip": "nasledovaniye\\Form1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwB8AAAAAAAAAAAAAAA==",
+              "ToolTip": "D:\\guseynovrasul\\nasledovaniye\\nasledovaniye\\Form1.cs*",
+              "RelativeToolTip": "nasledovaniye\\Form1.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T07:44:29.065Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "Dog.cs",
               "DocumentMoniker": "D:\\guseynovrasul\\nasledovaniye\\nasledovaniye\\Dog.cs",
               "RelativeDocumentMoniker": "nasledovaniye\\Dog.cs",
               "ToolTip": "D:\\guseynovrasul\\nasledovaniye\\nasledovaniye\\Dog.cs",
               "RelativeToolTip": "nasledovaniye\\Dog.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T07:43:35.974Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "Animal.cs",
               "DocumentMoniker": "D:\\guseynovrasul\\nasledovaniye\\nasledovaniye\\Animal.cs",
               "RelativeDocumentMoniker": "nasledovaniye\\Animal.cs",
               "ToolTip": "D:\\guseynovrasul\\nasledovaniye\\nasledovaniye\\Animal.cs",
               "RelativeToolTip": "nasledovaniye\\Animal.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T07:37:54.118Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "D:\\guseynovrasul\\nasledovaniye\\nasledovaniye\\Form1.cs",
               "RelativeDocumentMoniker": "nasledovaniye\\Form1.cs",
               "ToolTip": "D:\\guseynovrasul\\nasledovaniye\\nasledovaniye\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "RelativeToolTip": "nasledovaniye\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T07:36:42.552Z",
-              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+              "WhenOpened": "2026-12-01T07:36:42.552Z"
             }
           ]
         }

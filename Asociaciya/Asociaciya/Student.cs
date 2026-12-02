@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Asociaciya
 {
-    public class Student
+    public class Film
     {
         public string Name { get; set; }
     }

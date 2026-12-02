@@ -8,3 +8,4 @@ D:\guseynovrasul\zavisimost'\zavisimost'\obj\Debug\zavisimost'.csproj.GenerateRe
 D:\guseynovrasul\zavisimost'\zavisimost'\obj\Debug\zavisimost'.csproj.CoreCompileInputs.cache
 D:\guseynovrasul\zavisimost'\zavisimost'\obj\Debug\zavisimost'.exe
 D:\guseynovrasul\zavisimost'\zavisimost'\obj\Debug\zavisimost'.pdb
+D:\guseynovrasul\zavisimost'\zavisimost'\obj\Debug\zavisimost'.exe.config

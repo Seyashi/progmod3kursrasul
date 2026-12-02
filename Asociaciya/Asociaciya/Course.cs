@@ -7,17 +7,17 @@ using System.Xml.Serialization;
 
 namespace Asociaciya
 {
-    public class Course
+    public class Jenre
     {
-        private Student enrolledStudent;
+        private Film outFilm;
 
-        public void EnrollStudent(Student student)
+        public void OutFilm(Film film)
         {
-            enrolledStudent= student;
+            outFilm = film;
         }
-        public Student GetStudent()
+        public Film GetFilm()
         {
-            return enrolledStudent;
+            return outFilm;
         }
     }
 }
