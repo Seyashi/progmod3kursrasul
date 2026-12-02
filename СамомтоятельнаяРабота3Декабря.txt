@@ -3,7 +3,7 @@
 
 
 ---НАСЛЕДОВАНИЕ---
-
+↓
 -FILM.cs-
 {
     public class Film
@@ -23,7 +23,7 @@
 
 
 ---АССОЦИАЦИЯ---
-
+↓
 -FILM.cs-
 {
     public class Film
@@ -52,7 +52,7 @@
 
 
 ---АГРЕГАЦИЯ---
-
+↓
 -FILM.cs-
 {
     public class Film
@@ -69,7 +69,7 @@
 }
 
 ---КОМПОЗИЦИЯ---
-
+↓
 -FILM.cs-
 {
     public class Film
@@ -96,7 +96,7 @@
 }
 
 ---ЗАВИСИМОСТЬ---
-
+↓
 -FILM.cs-
 
 {
