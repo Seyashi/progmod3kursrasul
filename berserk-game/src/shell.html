@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>БЕРСЕРК: Две Судьбы — 3D арена на двоих</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body class="in-menu">
+
+<div id="ui">
+  <div class="vignette" id="vignette-guts"></div>
+  <div class="vignette" id="vignette-griffith"></div>
+  <div id="split-line"><span class="split-gem"></span></div>
+
+  <header id="topbar">
+    <div id="level-badge">
+      <span class="ornament-line"></span>
+      <span id="level-text">УРОВЕНЬ I</span>
+      <span class="ornament-line"></span>
+    </div>
+    <div id="objective-text">Порождений тьмы осталось: 0</div>
+    <div id="soul-counter"><span class="soul-diamond">◆</span><span id="soul-count">0</span><span class="soul-label">душ</span></div>
+  </header>
+
+  <div id="boss-bar" class="hidden">
+    <div class="boss-head"><span class="boss-skull">☠</span><span id="boss-name">ПОЖИРАТЕЛЬ ПЛОТИ</span></div>
+    <div class="boss-track"><div id="boss-fill"></div></div>
+  </div>
+
+  <div id="center-msg">
+    <div id="msg-title"></div>
+    <div id="msg-sub"></div>
+  </div>
+
+  <div id="portal-channel" class="hidden">
+    <div class="channel-label"><span>ПОГРУЖЕНИЕ В БЕЗДНУ</span><b id="portal-pct">0%</b></div>
+    <div class="channel-track"><div id="portal-fill"></div></div>
+  </div>
+
+  <div id="hud">
+    <section class="player-hud left" id="hud-guts">
+      <div class="portrait-frame small"><img id="hud-portrait-guts" alt="Гатс"></div>
+      <div class="hud-body">
+        <div class="hud-head"><span class="hero-name">ГАТС</span><span class="hp-num" id="hp-guts">150 / 150</span></div>
+        <div class="hp-track"><div class="hp-fill guts" id="hpfill-guts"></div><div class="hp-shine"></div></div>
+        <div class="hud-sub"><span class="hud-title" id="status-guts">ЧЁРНЫЙ МЕЧНИК</span><span class="revive-note" id="revive-guts"></span></div>
+      </div>
+    </section>
+
+    <section class="player-hud right" id="hud-griffith">
+      <div class="portrait-frame small"><img id="hud-portrait-griffith" alt="Гриффит"></div>
+      <div class="hud-body">
+        <div class="hud-head"><span class="hero-name">ГРИФФИТ</span><span class="hp-num" id="hp-griffith">125 / 125</span></div>
+        <div class="hp-track"><div class="hp-fill griffith" id="hpfill-griffith"></div><div class="hp-shine"></div></div>
+        <div class="hud-sub"><span class="hud-title" id="status-griffith">БЕЛЫЙ ЯСТРЕБ</span><span class="revive-note" id="revive-griffith"></span></div>
+      </div>
+    </section>
+
+    <div id="hint-bar">
+      <span><b>ГАТС</b> WASD · ПРОБЕЛ</span>
+      <i>·</i>
+      <span><b>ГРИФФИТ</b> ←↑↓→ · ENTER</span>
+      <i>·</i>
+      <span>P — пауза</span>
+      <i>·</i>
+      <span>M — звук</span>
+    </div>
+  </div>
+
+  <div id="fade"></div>
+
+  <section id="menu" class="overlay menu">
+    <div class="menu-grain"></div>
+    <div class="menu-content">
+      <div class="eyebrow">ТЁМНОЕ ФЭНТЕЗИ · КООПЕРАТИВ НА ОДНОМ ЭКРАНЕ</div>
+      <h1 class="game-title">
+        <span class="title-main">БЕРСЕРК</span>
+        <span class="title-sub"><i></i>ДВЕ СУДЬБЫ<i></i></span>
+      </h1>
+      <p class="tagline">Два проклятых воина. Одна арена. Бесконечная охота.</p>
+
+      <div class="hero-cards">
+        <article class="hero-card guts">
+          <div class="portrait-frame"><img id="menu-portrait-guts" alt="Гатс"></div>
+          <div class="hero-info">
+            <h2>ГАТС</h2>
+            <p>Чёрный Мечник</p>
+            <ul><li>Сокрушительные удары</li><li>Большой запас здоровья</li></ul>
+          </div>
+        </article>
+        <div class="vs-mark">⚔</div>
+        <article class="hero-card griffith">
+          <div class="portrait-frame"><img id="menu-portrait-griffith" alt="Гриффит"></div>
+          <div class="hero-info">
+            <h2>ГРИФФИТ</h2>
+            <p>Белый Ястреб</p>
+            <ul><li>Молниеносные атаки</li><li>Высокая скорость</li></ul>
+          </div>
+        </article>
+      </div>
+
+      <button id="start-btn" class="btn primary">ВОЙТИ В БЕЗДНУ</button>
+
+      <div class="menu-controls">
+        <div class="control-col">
+          <h3><span class="p-dot guts"></span> ИГРОК 1 — ГАТС</h3>
+          <p><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>движение</span><kbd class="wide">ПРОБЕЛ</kbd><span>удар</span></p>
+        </div>
+        <div class="control-col">
+          <h3><span class="p-dot griffith"></span> ИГРОК 2 — ГРИФФИТ</h3>
+          <p><kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd><span>движение</span><kbd class="wide">ENTER</kbd><span>удар</span></p>
+        </div>
+      </div>
+      <div class="menu-footer">
+        <span>Поддерживайте друг друга: павшего можно возродить, подойдя к нему.</span>
+        <span id="best-score">Лучший результат: —</span>
+      </div>
+      <div class="menu-version">Фанатская 3D-арена · v1.0</div>
+    </div>
+  </section>
+
+  <section id="pause" class="overlay panel-overlay hidden">
+    <div class="panel">
+      <div class="eyebrow">ПЕРЕДЫШКА</div>
+      <h2>ПАУЗА</h2>
+      <p class="panel-text">Тьма подождёт. Недолго.</p>
+      <div class="panel-keys">
+        <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> + <kbd class="wide">ПРОБЕЛ</kbd> — Гатс</span>
+        <span><kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd> + <kbd class="wide">ENTER</kbd> — Гриффит</span>
+      </div>
+      <button id="resume-btn" class="btn primary">ПРОДОЛЖИТЬ</button>
+      <button id="pause-menu-btn" class="btn ghost">В МЕНЮ</button>
+    </div>
+  </section>
+
+  <section id="gameover" class="overlay panel-overlay hidden">
+    <div class="panel gameover-panel">
+      <div class="eyebrow blood">ПОРАЖЕНИЕ</div>
+      <h2 class="death-title">ВЫ ПАЛИ</h2>
+      <p class="panel-text">Тьма поглотила обоих. Но проклятие сильнее смерти.</p>
+      <div class="run-stats">
+        <div><span>УРОВЕНЬ</span><b id="over-level">I</b></div>
+        <div><span>ДУШИ</span><b id="over-kills">0</b></div>
+        <div><span>РЕКОРД</span><b id="over-best">I</b></div>
+      </div>
+      <button id="restart-btn" class="btn primary">ВОССТАТЬ</button>
+      <button id="over-menu-btn" class="btn ghost">В МЕНЮ</button>
+    </div>
+  </section>
+
+  <div id="load-error">Не удалось загрузить Three.js. Проверьте подключение к интернету и обновите страницу.</div>
+</div>
+
+<script>
+window.FACE_DATA = /*__FACES__*/;
+setTimeout(function () {
+  if (!window.__GAME_READY__) {
+    var el = document.getElementById('load-error');
+    if (el) el.classList.add('show');
+  }
+}, 12000);
+</script>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+  }
+}
+</script>
+<script type="module">
+/*__GAME__*/
+</script>
+</body>
+</html>
