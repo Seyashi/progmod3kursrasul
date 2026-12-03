@@ -1,0 +1,10 @@
+D:\guseynovrasul\ClosedPrinciple\ClosedPrinciple\bin\Debug\ClosedPrinciple.exe.config
+D:\guseynovrasul\ClosedPrinciple\ClosedPrinciple\bin\Debug\ClosedPrinciple.exe
+D:\guseynovrasul\ClosedPrinciple\ClosedPrinciple\bin\Debug\ClosedPrinciple.pdb
+D:\guseynovrasul\ClosedPrinciple\ClosedPrinciple\obj\Debug\ClosedPrinciple.csproj.AssemblyReference.cache
+D:\guseynovrasul\ClosedPrinciple\ClosedPrinciple\obj\Debug\ClosedPrinciple.Form1.resources
+D:\guseynovrasul\ClosedPrinciple\ClosedPrinciple\obj\Debug\ClosedPrinciple.Properties.Resources.resources
+D:\guseynovrasul\ClosedPrinciple\ClosedPrinciple\obj\Debug\ClosedPrinciple.csproj.GenerateResource.cache
+D:\guseynovrasul\ClosedPrinciple\ClosedPrinciple\obj\Debug\ClosedPrinciple.csproj.CoreCompileInputs.cache
+D:\guseynovrasul\ClosedPrinciple\ClosedPrinciple\obj\Debug\ClosedPrinciple.exe
+D:\guseynovrasul\ClosedPrinciple\ClosedPrinciple\obj\Debug\ClosedPrinciple.pdb

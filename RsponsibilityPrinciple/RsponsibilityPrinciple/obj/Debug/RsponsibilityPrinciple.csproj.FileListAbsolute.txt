@@ -1,0 +1,10 @@
+D:\guseynovrasul\RsponsibilityPrinciple\RsponsibilityPrinciple\bin\Debug\RsponsibilityPrinciple.exe.config
+D:\guseynovrasul\RsponsibilityPrinciple\RsponsibilityPrinciple\bin\Debug\RsponsibilityPrinciple.exe
+D:\guseynovrasul\RsponsibilityPrinciple\RsponsibilityPrinciple\bin\Debug\RsponsibilityPrinciple.pdb
+D:\guseynovrasul\RsponsibilityPrinciple\RsponsibilityPrinciple\obj\Debug\RsponsibilityPrinciple.csproj.AssemblyReference.cache
+D:\guseynovrasul\RsponsibilityPrinciple\RsponsibilityPrinciple\obj\Debug\RsponsibilityPrinciple.Form1.resources
+D:\guseynovrasul\RsponsibilityPrinciple\RsponsibilityPrinciple\obj\Debug\RsponsibilityPrinciple.Properties.Resources.resources
+D:\guseynovrasul\RsponsibilityPrinciple\RsponsibilityPrinciple\obj\Debug\RsponsibilityPrinciple.csproj.GenerateResource.cache
+D:\guseynovrasul\RsponsibilityPrinciple\RsponsibilityPrinciple\obj\Debug\RsponsibilityPrinciple.csproj.CoreCompileInputs.cache
+D:\guseynovrasul\RsponsibilityPrinciple\RsponsibilityPrinciple\obj\Debug\RsponsibilityPrinciple.exe
+D:\guseynovrasul\RsponsibilityPrinciple\RsponsibilityPrinciple\obj\Debug\RsponsibilityPrinciple.pdb
