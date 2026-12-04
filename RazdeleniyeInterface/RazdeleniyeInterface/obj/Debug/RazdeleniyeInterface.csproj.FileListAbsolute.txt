@@ -1,0 +1,5 @@
+D:\guseynovrasul\RazdeleniyeInterface\RazdeleniyeInterface\obj\Debug\RazdeleniyeInterface.csproj.AssemblyReference.cache
+D:\guseynovrasul\RazdeleniyeInterface\RazdeleniyeInterface\obj\Debug\RazdeleniyeInterface.Form1.resources
+D:\guseynovrasul\RazdeleniyeInterface\RazdeleniyeInterface\obj\Debug\RazdeleniyeInterface.Properties.Resources.resources
+D:\guseynovrasul\RazdeleniyeInterface\RazdeleniyeInterface\obj\Debug\RazdeleniyeInterface.csproj.GenerateResource.cache
+D:\guseynovrasul\RazdeleniyeInterface\RazdeleniyeInterface\obj\Debug\RazdeleniyeInterface.csproj.CoreCompileInputs.cache
