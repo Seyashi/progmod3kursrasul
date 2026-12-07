@@ -49,7 +49,7 @@
 -Lr Разделение интерфейса "D:\guseynovrasul\RazdeleniyeInterface"
 
 ### Lab14 # Инверсия зависимостей 
-- Lr Инверсия зависимостей "D:\guseynovrasul\RazdeleniyeInterface"
+-Lr Инверсия зависимостей "D:\guseynovrasul\RazdeleniyeInterface"
 
 
 
