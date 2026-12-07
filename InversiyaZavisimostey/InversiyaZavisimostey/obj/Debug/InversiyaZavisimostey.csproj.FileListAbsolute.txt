@@ -1,0 +1,10 @@
+D:\guseynovrasul\InversiyaZavisimostey\InversiyaZavisimostey\bin\Debug\InversiyaZavisimostey.exe.config
+D:\guseynovrasul\InversiyaZavisimostey\InversiyaZavisimostey\bin\Debug\InversiyaZavisimostey.exe
+D:\guseynovrasul\InversiyaZavisimostey\InversiyaZavisimostey\bin\Debug\InversiyaZavisimostey.pdb
+D:\guseynovrasul\InversiyaZavisimostey\InversiyaZavisimostey\obj\Debug\InversiyaZavisimostey.csproj.AssemblyReference.cache
+D:\guseynovrasul\InversiyaZavisimostey\InversiyaZavisimostey\obj\Debug\InversiyaZavisimostey.Form1.resources
+D:\guseynovrasul\InversiyaZavisimostey\InversiyaZavisimostey\obj\Debug\InversiyaZavisimostey.Properties.Resources.resources
+D:\guseynovrasul\InversiyaZavisimostey\InversiyaZavisimostey\obj\Debug\InversiyaZavisimostey.csproj.GenerateResource.cache
+D:\guseynovrasul\InversiyaZavisimostey\InversiyaZavisimostey\obj\Debug\InversiyaZavisimostey.csproj.CoreCompileInputs.cache
+D:\guseynovrasul\InversiyaZavisimostey\InversiyaZavisimostey\obj\Debug\InversiyaZavisimostey.exe
+D:\guseynovrasul\InversiyaZavisimostey\InversiyaZavisimostey\obj\Debug\InversiyaZavisimostey.pdb
